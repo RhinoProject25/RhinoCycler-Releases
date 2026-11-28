@@ -1,0 +1,10 @@
+{
+  "version": "2.0.58",
+  "build": 77,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.58/RhinoCycler-Pro-v2.0.58.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.58/RhinoCycler-Pro-v2.0.58.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.58/rhinocycler-pro_2.0.58_arm64.deb",
+  "updatedAt": "2026-11-28T02:05:00Z",
+  "releaseNotes": "v2.0.58: Plan de Cultivo sincronizado con superciclos no-24h, foco táctil 1x-4x + cuadraditos IA, sustrato 100% Coco, ping ESP32 autenticado, JWT en voz/música/copiloto y filtro -127°C DS18B20.",
+  "debSha256": "52dc6d6da989fdffbed3884a6740802d0d20cf3a05cb0ec3bc91bf9e3460d934"
+}
