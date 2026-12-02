@@ -1,12 +1,12 @@
 {
-  "version": "2.0.66",
-  "build": 85,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.66/RhinoCycler-Pro-v2.0.66.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.66/RhinoCycler-Pro-v2.0.66.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.66/rhinocycler-pro_2.0.66_arm64.deb",
-  "updatedAt": "2026-12-02T16:55:00Z",
-  "releaseNotes": "v2.0.66 (build 85): Eliminada falsa alerta de 'Temperatura de Solución Alta' en Android (la DS18B20 mide temperatura del runoff para ATC de EC, no el tanque Wim Hof), barra superior limpia en DMG Mac y Orange Pi (RAM compactada a %, sin Lotes/Push ni Hablar/Velocidad en DMG).",
-  "debSha256": "00fd23b392d8d87aaa521f6767c9ab611192be779f472247c59018ff6a1223df",
-  "releasedAt": "2026-12-02T13:55:00-03:00",
-  "notes": "v2.0.66 (build 85): Eliminada falsa alerta de 'Temperatura de Solución Alta' en Android (la DS18B20 mide temperatura del runoff para ATC de EC, no el tanque Wim Hof), barra superior limpia en DMG Mac y Orange Pi (RAM compactada a %, sin Lotes/Push ni Hablar/Velocidad en DMG)."
+  "version": "2.0.67",
+  "build": 86,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.67/RhinoCycler-Pro-v2.0.67.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.67/RhinoCycler-Pro-v2.0.67.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.67/rhinocycler-pro_2.0.67_arm64.deb",
+  "updatedAt": "2026-12-02T17:35:00Z",
+  "releaseNotes": "v2.0.67 (build 86): Deadband anti-ruido en piso seco para CH-03 COCO SOIL VWC en Android (<=1.5% estable en 0.0% + estado 'Seco / En aire'), sin falsa alerta de temp. de solución DS18B20, barra superior limpia DMG/Orange Pi y Web en Vercel sincronizada a v2.0.67.",
+  "debSha256": "7d9f2bf6d6c02984903cf60a16ab5f2215d9cfbf16417c1fc9adbcda37827af8",
+  "releasedAt": "2026-12-02T14:35:00-03:00",
+  "notes": "v2.0.67 (build 86): Deadband anti-ruido en piso seco para CH-03 COCO SOIL VWC en Android (<=1.5% estable en 0.0% + estado 'Seco / En aire'), sin falsa alerta de temp. de solución DS18B20, barra superior limpia DMG/Orange Pi y Web en Vercel sincronizada a v2.0.67."
 }
