@@ -1,12 +1,12 @@
 {
-  "version": "2.0.65",
-  "build": 84,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.65/RhinoCycler-Pro-v2.0.65.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.65/RhinoCycler-Pro-v2.0.65.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.65/rhinocycler-pro_2.0.65_arm64.deb",
-  "updatedAt": "2026-12-02T16:30:00Z",
-  "releaseNotes": "v2.0.65 (build 84): Contratos de comandos alineados Web/Android ↔ Hub/ESP32 (parada de emergencia, limpieza, clima y toggle cámara), pulido visual Orange Pi 1024x600 (sub-tabs ocultos si hay 1 solo, sin dobles íconos, modal espectral sin scroll, Potencia con filtros de 16 relés y Consumo/ROI en popup, Riego compactado con popups) y nuevo Simulador Físico de Sala (7 y 30 días) en Web y Android.",
-  "debSha256": "8b72ad862326445ce99492199c66a9cab5d955b69cd191ea04d959c0171451a6",
-  "releasedAt": "2026-12-02T13:20:00-03:00",
-  "notes": "v2.0.65 (build 84): Contratos de comandos alineados Web/Android ↔ Hub/ESP32 (parada de emergencia, limpieza, clima y toggle cámara), pulido visual Orange Pi 1024x600 (sub-tabs ocultos si hay 1 solo, sin dobles íconos, modal espectral sin scroll, Potencia con filtros de 16 relés y Consumo/ROI en popup, Riego compactado con popups) y nuevo Simulador Físico de Sala (7 y 30 días) en Web y Android."
+  "version": "2.0.66",
+  "build": 85,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.66/RhinoCycler-Pro-v2.0.66.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.66/RhinoCycler-Pro-v2.0.66.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.66/rhinocycler-pro_2.0.66_arm64.deb",
+  "updatedAt": "2026-12-02T16:55:00Z",
+  "releaseNotes": "v2.0.66 (build 85): Eliminada falsa alerta de 'Temperatura de Solución Alta' en Android (la DS18B20 mide temperatura del runoff para ATC de EC, no el tanque Wim Hof), barra superior limpia en DMG Mac y Orange Pi (RAM compactada a %, sin Lotes/Push ni Hablar/Velocidad en DMG).",
+  "debSha256": "00fd23b392d8d87aaa521f6767c9ab611192be779f472247c59018ff6a1223df",
+  "releasedAt": "2026-12-02T13:55:00-03:00",
+  "notes": "v2.0.66 (build 85): Eliminada falsa alerta de 'Temperatura de Solución Alta' en Android (la DS18B20 mide temperatura del runoff para ATC de EC, no el tanque Wim Hof), barra superior limpia en DMG Mac y Orange Pi (RAM compactada a %, sin Lotes/Push ni Hablar/Velocidad en DMG)."
 }
