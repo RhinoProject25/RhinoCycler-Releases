@@ -1,10 +1,10 @@
 {
-  "version": "2.0.63",
-  "build": 82,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.63/RhinoCycler-Pro-v2.0.63.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.63/RhinoCycler-Pro-v2.0.63.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.63/rhinocycler-pro_2.0.63_arm64.deb",
-  "updatedAt": "2026-12-02T12:10:04Z",
-  "releaseNotes": "v2.0.63: Interfaz simplificada con popups y desplegables en Orange Pi, DMG y Android APK (accesos rápidos 1-toque en Inicio, Plan & Dieta y Bitácora con menú de popups, mapa de 16 macetas plegable, Calibración en grilla de tarjetas individuales, y popup P1/P2/P3 + 10 marcas y Superciclo en Android). Respaldo completo guardado en tag backup-pre-ui-popups-v2.0.62.",
-  "debSha256": "80c74a1b48f81dcdea6ba8f6a350d2e2b3548359feed53aa7889d97e1ae5af46"
+  "version": "2.0.64",
+  "build": 83,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.64/RhinoCycler-Pro-v2.0.64.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.64/RhinoCycler-Pro-v2.0.64.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.64/rhinocycler-pro_2.0.64_arm64.deb",
+  "updatedAt": "2026-12-02T14:10:09Z",
+  "releaseNotes": "v2.0.64: Control Espectral Real en ESP32 + Orange Pi + DMG + Android APK (ventanas automáticas de superciclo para Deep Red R10, UV30 R11 con bloqueo nocturno duro y tope 3h, IR40 R12 con Sleep Trigger real cruzando día->noche, y pulsos manuales con auto-apagado garantizado). Incluye además todos los modales restaurados y verificados en smoke test.",
+  "debSha256": "0e9734dcfc1355cfa0c678e69ae2a0358fd6c17addba4061389d8edcc7698b62"
 }
