@@ -1,10 +1,10 @@
 {
-  "version": "2.0.62",
-  "build": 81,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.62/RhinoCycler-Pro-v2.0.62.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.62/RhinoCycler-Pro-v2.0.62.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.62/rhinocycler-pro_2.0.62_arm64.deb",
-  "updatedAt": "2026-12-02T02:43:04Z",
-  "releaseNotes": "v2.0.62: Planilla Única de Nuevo Cultivo nativa en Android APK (+ acceso directo en DMG/Orange Pi), notificaciones automáticas al celular cuando hay nueva versión disponible, y ventana modal completa + historial al tocar cualquier notificación/mensaje en Android (nunca más desaparecen).",
-  "debSha256": "227db7e975fed4c2c0c21cd5cbd14b8b8726b159b8684528ac0cec3b0d014099"
+  "version": "2.0.63",
+  "build": 82,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.63/RhinoCycler-Pro-v2.0.63.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.63/RhinoCycler-Pro-v2.0.63.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.63/rhinocycler-pro_2.0.63_arm64.deb",
+  "updatedAt": "2026-12-02T12:10:04Z",
+  "releaseNotes": "v2.0.63: Interfaz simplificada con popups y desplegables en Orange Pi, DMG y Android APK (accesos rápidos 1-toque en Inicio, Plan & Dieta y Bitácora con menú de popups, mapa de 16 macetas plegable, Calibración en grilla de tarjetas individuales, y popup P1/P2/P3 + 10 marcas y Superciclo en Android). Respaldo completo guardado en tag backup-pre-ui-popups-v2.0.62.",
+  "debSha256": "80c74a1b48f81dcdea6ba8f6a350d2e2b3548359feed53aa7889d97e1ae5af46"
 }
