@@ -1,10 +1,10 @@
 {
-  "version": "2.0.61",
-  "build": 80,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.61/RhinoCycler-Pro-v2.0.61.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.61/RhinoCycler-Pro-v2.0.61.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.61/rhinocycler-pro_2.0.61_arm64.deb",
-  "updatedAt": "2026-12-02T02:15:00Z",
-  "releaseNotes": "v2.0.61: Fix definitivo del actualizador OTA Android y modal Web/Orange Pi (descarga siempre la última URL remota desde GitHub Releases, nunca versión vieja), Planilla Única de Nuevo Cultivo, Protector de Pantalla Rhino's Farm 5 min y Crop Steering P1/P2/P3 + 10 marcas.",
-  "debSha256": "15424cfc581af39c12a63b655d766e331f67c3b2e82eaef4b2ef6c114b3f7c2a"
+  "version": "2.0.62",
+  "build": 81,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.62/RhinoCycler-Pro-v2.0.62.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.62/RhinoCycler-Pro-v2.0.62.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.62/rhinocycler-pro_2.0.62_arm64.deb",
+  "updatedAt": "2026-12-02T02:43:04Z",
+  "releaseNotes": "v2.0.62: Planilla Única de Nuevo Cultivo nativa en Android APK (+ acceso directo en DMG/Orange Pi), notificaciones automáticas al celular cuando hay nueva versión disponible, y ventana modal completa + historial al tocar cualquier notificación/mensaje en Android (nunca más desaparecen).",
+  "debSha256": "227db7e975fed4c2c0c21cd5cbd14b8b8726b159b8684528ac0cec3b0d014099"
 }
