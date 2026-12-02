@@ -6,5 +6,5 @@
   "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.64/rhinocycler-pro_2.0.64_arm64.deb",
   "updatedAt": "2026-12-02T14:10:09Z",
   "releaseNotes": "v2.0.64: Control Espectral Real en ESP32 + Orange Pi + DMG + Android APK (ventanas automáticas de superciclo para Deep Red R10, UV30 R11 con bloqueo nocturno duro y tope 3h, IR40 R12 con Sleep Trigger real cruzando día->noche, y pulsos manuales con auto-apagado garantizado). Incluye además todos los modales restaurados y verificados en smoke test.",
-  "debSha256": "0e9734dcfc1355cfa0c678e69ae2a0358fd6c17addba4061389d8edcc7698b62"
+  "debSha256": "ca2ae7dcb5f4bd974315c1e530f2a1746a04c56e6bb2f6cbb615022e4f42a1c8"
 }
