@@ -1,13 +1,13 @@
 {
-  "version": "2.0.69",
-  "build": 88,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.69/RhinoCycler-Pro-v2.0.69.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.69/RhinoCycler-Pro-v2.0.69.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.69/rhinocycler-pro_2.0.69_arm64.deb",
+  "version": "2.0.70",
+  "build": 89,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.70/RhinoCycler-Pro-v2.0.70.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.70/RhinoCycler-Pro-v2.0.70.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.70/rhinocycler-pro_2.0.70_arm64.deb",
   "updatedAt": "2026-12-02T19:00:00Z",
-  "releaseNotes": "v2.0.69 (build 88): Sincronización automática de sesión LAN Casa ↔ 4G/Tailscale en la APK Android (sin pedir re-login al cambiar de red), botón 1-toque de Cámara 1080p en la barra superior mobile, ocultamiento definitivo de controles de voz de Orange Pi en celulares/Mac y arquitectura modular HTML/CSS.",
-  "debSha256": "9a3c3d4062ea55963004ab6b65e1c5c4020845b5ffb87ee7ab02d1134b1fbbbb",
+  "releaseNotes": "v2.0.70 (build 89): Optimización integral de CPU (-90% en Orange Pi hasta 36 °C / 98% idle) y RAM (MALLOC_ARENA_MAX=2), reducción de -70% tráfico 4G/batería en visión NPU, Botón Atrás inteligente + re-conexión automática LAN↔4G en Android APK y Configurador de Bot de Telegram integrado.",
+  "debSha256": "68c645045beea8c87f3f756d83710c224e5de879804413a316ac07eb5d1e9aab",
   "releasedAt": "2026-12-02T16:00:00-03:00",
-  "notes": "v2.0.69 (build 88): Sincronización automática de sesión LAN Casa ↔ 4G/Tailscale en la APK Android (sin pedir re-login al cambiar de red), botón 1-toque de Cámara 1080p en la barra superior mobile, ocultamiento definitivo de controles de voz de Orange Pi en celulares/Mac y arquitectura modular HTML/CSS.",
-  "date": "2026-12-02"
+  "notes": "v2.0.70 (build 89): Optimización integral de CPU (-90% en Orange Pi hasta 36 °C / 98% idle) y RAM (MALLOC_ARENA_MAX=2), reducción de -70% tráfico 4G/batería en visión NPU, Botón Atrás inteligente + re-conexión automática LAN↔4G en Android APK y Configurador de Bot de Telegram integrado.",
+  "date": "2026-12-03"
 }
