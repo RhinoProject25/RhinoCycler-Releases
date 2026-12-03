@@ -1,12 +1,13 @@
 {
-  "version": "2.0.68",
-  "build": 87,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.68/RhinoCycler-Pro-v2.0.68.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.68/RhinoCycler-Pro-v2.0.68.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.68/rhinocycler-pro_2.0.68_arm64.deb",
+  "version": "2.0.69",
+  "build": 88,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.69/RhinoCycler-Pro-v2.0.69.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.69/RhinoCycler-Pro-v2.0.69.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.69/rhinocycler-pro_2.0.69_arm64.deb",
   "updatedAt": "2026-12-02T19:00:00Z",
-  "releaseNotes": "v2.0.68 (build 87): APK Android Unificada estilo Orange Pi / DMG — misma interfaz exacta en los 4 dispositivos (5 solapas, popups limpios, consola espectral G8600+DR/UV/IR y Simulador 7d), conmutación automática LAN Casa ↔ Orange Pi Remoto HTTPS, sesión compartida sin doble login, notificaciones nativas + bandeja de mensajes intactas y botón 1-toque para alternar a Vista Nativa.",
-  "debSha256": "f885e739597502410b8bd46847ee9b42b76ab5f6291a2420283e2d3b887504be",
+  "releaseNotes": "v2.0.69 (build 88): Sincronización automática de sesión LAN Casa ↔ 4G/Tailscale en la APK Android (sin pedir re-login al cambiar de red), botón 1-toque de Cámara 1080p en la barra superior mobile, ocultamiento definitivo de controles de voz de Orange Pi en celulares/Mac y arquitectura modular HTML/CSS.",
+  "debSha256": "9a3c3d4062ea55963004ab6b65e1c5c4020845b5ffb87ee7ab02d1134b1fbbbb",
   "releasedAt": "2026-12-02T16:00:00-03:00",
-  "notes": "v2.0.68 (build 87): APK Android Unificada estilo Orange Pi / DMG — misma interfaz exacta en los 4 dispositivos (5 solapas, popups limpios, consola espectral G8600+DR/UV/IR y Simulador 7d), conmutación automática LAN Casa ↔ Orange Pi Remoto HTTPS, sesión compartida sin doble login, notificaciones nativas + bandeja de mensajes intactas y botón 1-toque para alternar a Vista Nativa."
+  "notes": "v2.0.69 (build 88): Sincronización automática de sesión LAN Casa ↔ 4G/Tailscale en la APK Android (sin pedir re-login al cambiar de red), botón 1-toque de Cámara 1080p en la barra superior mobile, ocultamiento definitivo de controles de voz de Orange Pi en celulares/Mac y arquitectura modular HTML/CSS.",
+  "date": "2026-12-02"
 }
