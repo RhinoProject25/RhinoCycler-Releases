@@ -1,13 +1,13 @@
 {
-  "version": "2.0.70",
-  "build": 89,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.70/RhinoCycler-Pro-v2.0.70.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.70/RhinoCycler-Pro-v2.0.70.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.70/rhinocycler-pro_2.0.70_arm64.deb",
-  "updatedAt": "2026-12-02T19:00:00Z",
-  "releaseNotes": "v2.0.70 (build 89): Optimización integral de CPU (-90% en Orange Pi hasta 36 °C / 98% idle) y RAM (MALLOC_ARENA_MAX=2), reducción de -70% tráfico 4G/batería en visión NPU, Botón Atrás inteligente + re-conexión automática LAN↔4G en Android APK y Configurador de Bot de Telegram integrado.",
-  "debSha256": "68c645045beea8c87f3f756d83710c224e5de879804413a316ac07eb5d1e9aab",
-  "releasedAt": "2026-12-02T16:00:00-03:00",
-  "notes": "v2.0.70 (build 89): Optimización integral de CPU (-90% en Orange Pi hasta 36 °C / 98% idle) y RAM (MALLOC_ARENA_MAX=2), reducción de -70% tráfico 4G/batería en visión NPU, Botón Atrás inteligente + re-conexión automática LAN↔4G en Android APK y Configurador de Bot de Telegram integrado.",
-  "date": "2026-12-03"
+  "version": "2.0.71",
+  "build": 90,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.71/RhinoCycler-Pro-v2.0.71.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.71/RhinoCycler-Pro-v2.0.71.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.71/rhinocycler-pro_2.0.71_arm64.deb",
+  "updatedAt": "2026-12-06T14:00:00Z",
+  "releaseNotes": "v2.0.71 (build 90): Olas 1 y 2 completas — Wizard Pre-Vuelo 10 puntos, Guardia NPU + silencio mantenimiento 15m, auditoría nocturna anti-fugas (sin falsas alertas en Standby), medidor diario Gemini, fusión Visión×Sondas F1–F4 + ETA LED, clasificador foliar ONNX Track 2 + Gatekeeper USD 0, documental Time-Lapse semanal Telegram (/timelapse y /guardia), centinela anti-Botrytis/fallas físicas y firmware ESP32 con Crop Steering Superciclo P1/P2/P3 + ALARM_NO_FLOW.",
+  "debSha256": "603e66afc23a464e36f9ae401fc368d9850812d3f736fed1db49858876747213",
+  "releasedAt": "2026-12-06T11:00:00-03:00",
+  "notes": "v2.0.71 (build 90): Olas 1 y 2 completas — Wizard Pre-Vuelo 10 puntos, Guardia NPU + silencio mantenimiento 15m, auditoría nocturna anti-fugas (sin falsas alertas en Standby), medidor diario Gemini, fusión Visión×Sondas F1–F4 + ETA LED, clasificador foliar ONNX Track 2 + Gatekeeper USD 0, documental Time-Lapse semanal Telegram (/timelapse y /guardia), centinela anti-Botrytis/fallas físicas y firmware ESP32 con Crop Steering Superciclo P1/P2/P3 + ALARM_NO_FLOW.",
+  "date": "2026-12-06"
 }
