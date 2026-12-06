@@ -1,13 +1,13 @@
 {
-  "version": "2.0.71",
-  "build": 90,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.71/RhinoCycler-Pro-v2.0.71.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.71/RhinoCycler-Pro-v2.0.71.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.71/rhinocycler-pro_2.0.71_arm64.deb",
+  "version": "2.0.72",
+  "build": 91,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.72/RhinoCycler-Pro-v2.0.72.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.72/RhinoCycler-Pro-v2.0.72.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.72/rhinocycler-pro_2.0.72_arm64.deb",
   "updatedAt": "2026-12-06T14:00:00Z",
-  "releaseNotes": "v2.0.71 (build 90): Olas 1 y 2 completas — Wizard Pre-Vuelo 10 puntos, Guardia NPU + silencio mantenimiento 15m, auditoría nocturna anti-fugas (sin falsas alertas en Standby), medidor diario Gemini, fusión Visión×Sondas F1–F4 + ETA LED, clasificador foliar ONNX Track 2 + Gatekeeper USD 0, documental Time-Lapse semanal Telegram (/timelapse y /guardia), centinela anti-Botrytis/fallas físicas y firmware ESP32 con Crop Steering Superciclo P1/P2/P3 + ALARM_NO_FLOW.",
-  "debSha256": "603e66afc23a464e36f9ae401fc368d9850812d3f736fed1db49858876747213",
+  "releaseNotes": "v2.0.72 (build 91): Respuesta instantánea en relés LAN y fluidez total en Modo Escritorio APK — WiFi.setSleep(false) + TX máxima y Connection: close en ESP32 (elimina pérdidas de paquetes Wi-Fi), lock LAN con prioridad de comandos, reintentos rápidos y estado optimista en vivo en Orange Pi Hub, y WebView APK sin SwipeRefresh ni MutationObserver bloqueante para scroll suave.",
+  "debSha256": "a3d4082ef6b9f6af3dc204432f94b2128ce40b24a9860c84bfa1fae24f91e8de",
   "releasedAt": "2026-12-06T11:00:00-03:00",
-  "notes": "v2.0.71 (build 90): Olas 1 y 2 completas — Wizard Pre-Vuelo 10 puntos, Guardia NPU + silencio mantenimiento 15m, auditoría nocturna anti-fugas (sin falsas alertas en Standby), medidor diario Gemini, fusión Visión×Sondas F1–F4 + ETA LED, clasificador foliar ONNX Track 2 + Gatekeeper USD 0, documental Time-Lapse semanal Telegram (/timelapse y /guardia), centinela anti-Botrytis/fallas físicas y firmware ESP32 con Crop Steering Superciclo P1/P2/P3 + ALARM_NO_FLOW.",
+  "notes": "v2.0.72 (build 91): Respuesta instantánea en relés LAN y fluidez total en Modo Escritorio APK — WiFi.setSleep(false) + TX máxima y Connection: close en ESP32 (elimina pérdidas de paquetes Wi-Fi), lock LAN con prioridad de comandos, reintentos rápidos y estado optimista en vivo en Orange Pi Hub, y WebView APK sin SwipeRefresh ni MutationObserver bloqueante para scroll suave.",
   "date": "2026-12-06"
 }
