@@ -1,13 +1,13 @@
 {
-  "version": "2.0.73",
-  "build": 92,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.73/RhinoCycler-Pro-v2.0.73.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.73/RhinoCycler-Pro-v2.0.73.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.73/rhinocycler-pro_2.0.73_arm64.deb",
+  "version": "2.0.74",
+  "build": 93,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.74/RhinoCycler-Pro-v2.0.74.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.74/RhinoCycler-Pro-v2.0.74.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.74/rhinocycler-pro_2.0.74_arm64.deb",
   "updatedAt": "2026-12-06T14:00:00Z",
-  "releaseNotes": "v2.0.73 (build 92): Ola 3 completa — Switch de Voz 3 Estados (Completa / Solo Comandos / Silenciada), wake-word acústico propio openWakeWord ONNX (rhino_wakeword.onnx), caché LRU WAV Edge-TTS en disco, detector de falla de calefactor y motor Crop Steering Fase 2/3 con aprendizaje por superciclo, metas por marca/sustrato y ajustes acotados ±15%.",
-  "debSha256": "1ab248b2450ec9330ef3df94449bc4c41f9a9a58b3fbd03a337dd8f796a4fadd",
+  "releaseNotes": "v2.0.74 (build 93): Plan Maestro Completo (4 Olas / 9 Pilares) — Pilar 8 migración turnkey NVMe (/mnt/ssd, --dry-run, guardia exFAT), Pilar 1B curador dataset foliar NPU Track 2, Pilar 9 detector acústico ONNX nocturno (goteo/arco/extractor), y detectores físicos extractor/chiller en Sentinel.",
+  "debSha256": "de8609d3fdc4e890dccd04fa5abd9639436886a585b2302504a8ea3a900b1492",
   "releasedAt": "2026-12-06T11:00:00-03:00",
-  "notes": "v2.0.73 (build 92): Ola 3 completa — Switch de Voz 3 Estados (Completa / Solo Comandos / Silenciada), wake-word acústico propio openWakeWord ONNX (rhino_wakeword.onnx), caché LRU WAV Edge-TTS en disco, detector de falla de calefactor y motor Crop Steering Fase 2/3 con aprendizaje por superciclo, metas por marca/sustrato y ajustes acotados ±15%.",
+  "notes": "v2.0.74 (build 93): Plan Maestro Completo (4 Olas / 9 Pilares) — Pilar 8 migración turnkey NVMe (/mnt/ssd, --dry-run, guardia exFAT), Pilar 1B curador dataset foliar NPU Track 2, Pilar 9 detector acústico ONNX nocturno (goteo/arco/extractor), y detectores físicos extractor/chiller en Sentinel.",
   "date": "2026-12-06"
 }
