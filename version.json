@@ -1,13 +1,13 @@
 {
-  "version": "2.0.76",
-  "build": 95,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.76/RhinoCycler-Pro-v2.0.76.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.76/RhinoCycler-Pro-v2.0.76.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.76/rhinocycler-pro_2.0.76_arm64.deb",
-  "updatedAt": "2026-12-07T00:05:00Z",
-  "releaseNotes": "v2.0.76 (build 95): Optimización integral ESP32/Orange Pi/Web (muestreo escalonado, delta WS/SSE, GZip, Connection: close), Modo Secado 60/60 + detección bloqueos pH/EC + salud HW + Modo Nocturno Sala Oscura, y simplificación visual Teenage Engineering (bancos A/B/C en Sistema, cajón colapsable AROYA y barra superior limpia).",
-  "debSha256": "c9f19f41400c5c0019056f00b7b57ae37d7451f52bc22f7b8459d9f56831e07a",
-  "releasedAt": "2026-12-06T21:05:00-03:00",
-  "notes": "v2.0.76 (build 95): Optimización integral ESP32/Orange Pi/Web (muestreo escalonado, delta WS/SSE, GZip, Connection: close), Modo Secado 60/60 + detección bloqueos pH/EC + salud HW + Modo Nocturno Sala Oscura, y simplificación visual Teenage Engineering (bancos A/B/C en Sistema, cajón colapsable AROYA y barra superior limpia).",
-  "date": "2026-12-06"
+  "version": "2.0.77",
+  "build": 96,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.77/RhinoCycler-Pro-v2.0.77.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.77/RhinoCycler-Pro-v2.0.77.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.77/rhinocycler-pro_2.0.77_arm64.deb",
+  "updatedAt": "2026-12-07T14:00:00Z",
+  "releaseNotes": "v2.0.77 (build 96): Suite NASA x Teenage Engineering en 3 fases (Gemelo Biofísico + Horizonte MPC 12h, Sismógrafo Circadiano por Flujo Óptico + IR40, Caja Negra OP-1 con LTTB, Lote Dorado y Dossier), silencio de alertas en Standby/Limpieza, limpieza de telemetría duplicada, accesos rápidos en 1 fila, scroll 2 dedos y hardening UFW/SSH/Fail2Ban.",
+  "debSha256": "420ea77553ddfe2c99570433e0a234a52e66a556333ab025644484c98c5b5fe6",
+  "releasedAt": "2026-12-07T11:00:00-03:00",
+  "notes": "v2.0.77 (build 96): Suite NASA x Teenage Engineering en 3 fases (Gemelo Biofísico + Horizonte MPC 12h, Sismógrafo Circadiano por Flujo Óptico + IR40, Caja Negra OP-1 con LTTB, Lote Dorado y Dossier), silencio de alertas en Standby/Limpieza, limpieza de telemetría duplicada, accesos rápidos en 1 fila, scroll 2 dedos y hardening UFW/SSH/Fail2Ban.",
+  "date": "2026-12-07"
 }
