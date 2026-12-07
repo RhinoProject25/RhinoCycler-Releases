@@ -1,13 +1,13 @@
 {
-  "version": "2.0.77",
-  "build": 96,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.77/RhinoCycler-Pro-v2.0.77.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.77/RhinoCycler-Pro-v2.0.77.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.77/rhinocycler-pro_2.0.77_arm64.deb",
-  "updatedAt": "2026-12-07T14:00:00Z",
-  "releaseNotes": "v2.0.77 (build 96): Suite NASA x Teenage Engineering en 3 fases (Gemelo Biofísico + Horizonte MPC 12h, Sismógrafo Circadiano por Flujo Óptico + IR40, Caja Negra OP-1 con LTTB, Lote Dorado y Dossier), silencio de alertas en Standby/Limpieza, limpieza de telemetría duplicada, accesos rápidos en 1 fila, scroll 2 dedos y hardening UFW/SSH/Fail2Ban.",
-  "debSha256": "420ea77553ddfe2c99570433e0a234a52e66a556333ab025644484c98c5b5fe6",
-  "releasedAt": "2026-12-07T11:00:00-03:00",
-  "notes": "v2.0.77 (build 96): Suite NASA x Teenage Engineering en 3 fases (Gemelo Biofísico + Horizonte MPC 12h, Sismógrafo Circadiano por Flujo Óptico + IR40, Caja Negra OP-1 con LTTB, Lote Dorado y Dossier), silencio de alertas en Standby/Limpieza, limpieza de telemetría duplicada, accesos rápidos en 1 fila, scroll 2 dedos y hardening UFW/SSH/Fail2Ban.",
+  "version": "2.0.78",
+  "build": 97,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.78/RhinoCycler-Pro-v2.0.78.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.78/RhinoCycler-Pro-v2.0.78.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.78/rhinocycler-pro_2.0.78_arm64.deb",
+  "updatedAt": "2026-12-07T21:45:00Z",
+  "releaseNotes": "v2.0.78 (build 97): Bidón de desagote por tiempo real de bomba R8 (2.0 L/min editable), control de runoff P23 con pre-freno/espera/remate proporcional desde el plan Crop Steering, calibración 3D diagonal sin lámpara LED, pantalla Orange Pi 7\" al 100% de ancho, eliminación de Modo Monitor OLED y mejoras de auditoría UI.",
+  "debSha256": "4fc50ffedd08db9606d00181b7d0810eb81e78d0d3c67e9217fcab3870a4f67d",
+  "releasedAt": "2026-12-07T18:45:00-03:00",
+  "notes": "v2.0.78 (build 97): Bidón de desagote por tiempo real de bomba R8 (2.0 L/min editable), control de runoff P23 con pre-freno/espera/remate proporcional desde el plan Crop Steering, calibración 3D diagonal sin lámpara LED, pantalla Orange Pi 7\" al 100% de ancho, eliminación de Modo Monitor OLED y mejoras de auditoría UI.",
   "date": "2026-12-07"
 }
