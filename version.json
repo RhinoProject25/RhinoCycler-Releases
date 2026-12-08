@@ -1,13 +1,12 @@
 {
-  "version": "2.0.78",
-  "build": 97,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.78/RhinoCycler-Pro-v2.0.78.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.78/RhinoCycler-Pro-v2.0.78.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.78/rhinocycler-pro_2.0.78_arm64.deb",
-  "updatedAt": "2026-12-07T21:45:00Z",
-  "releaseNotes": "v2.0.78 (build 97): Bidón de desagote por tiempo real de bomba R8 (2.0 L/min editable), control de runoff P23 con pre-freno/espera/remate proporcional desde el plan Crop Steering, calibración 3D diagonal sin lámpara LED, pantalla Orange Pi 7\" al 100% de ancho, eliminación de Modo Monitor OLED y mejoras de auditoría UI.",
-  "debSha256": "4fc50ffedd08db9606d00181b7d0810eb81e78d0d3c67e9217fcab3870a4f67d",
-  "releasedAt": "2026-12-07T18:45:00-03:00",
-  "notes": "v2.0.78 (build 97): Bidón de desagote por tiempo real de bomba R8 (2.0 L/min editable), control de runoff P23 con pre-freno/espera/remate proporcional desde el plan Crop Steering, calibración 3D diagonal sin lámpara LED, pantalla Orange Pi 7\" al 100% de ancho, eliminación de Modo Monitor OLED y mejoras de auditoría UI.",
-  "date": "2026-12-07"
+  "version": "2.0.79",
+  "build": 98,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.79/RhinoCycler-Pro-v2.0.79.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.79/RhinoCycler-Pro-v2.0.79.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.79/rhinocycler-pro_2.0.79_arm64.deb",
+  "debSha256": "0aabf19931fd8fcc331dab44ebdb35a924ca576c156b05077fa8089be55e6cc2",
+  "releaseNotes": "v2.0.79 (build 98): Modo Táctil 7\" Fit-to-Screen en Orange Pi (1024x600 nativo, fuzz=16, calibrador 4 esquinas y dock inferior), Modo Claro Lab Studio con gráficos adaptativos, reproductor MP3 SSD con skin Winamp 2.x, WebRTC AEC + fix voz fantasma, optimización térmica CPU (-5°C), fix scroll APK Android y Pilar 9B dataset acústico real.",
+  "releaseDate": "2026-12-08",
+  "mandatory": false,
+  "notes": "v2.0.79 (build 98): Modo Táctil 7\" Fit-to-Screen en Orange Pi (1024x600 nativo, fuzz=16, calibrador 4 esquinas y dock inferior), Modo Claro Lab Studio con gráficos adaptativos, reproductor MP3 SSD con skin Winamp 2.x, WebRTC AEC + fix voz fantasma, optimización térmica CPU (-5°C), fix scroll APK Android y Pilar 9B dataset acústico real."
 }
