@@ -1,12 +1,12 @@
 {
-  "version": "2.0.79",
-  "build": 98,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.79/RhinoCycler-Pro-v2.0.79.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.79/RhinoCycler-Pro-v2.0.79.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.79/rhinocycler-pro_2.0.79_arm64.deb",
-  "debSha256": "0aabf19931fd8fcc331dab44ebdb35a924ca576c156b05077fa8089be55e6cc2",
-  "releaseNotes": "v2.0.79 (build 98): Modo Táctil 7\" Fit-to-Screen en Orange Pi (1024x600 nativo, fuzz=16, calibrador 4 esquinas y dock inferior), Modo Claro Lab Studio con gráficos adaptativos, reproductor MP3 SSD con skin Winamp 2.x, WebRTC AEC + fix voz fantasma, optimización térmica CPU (-5°C), fix scroll APK Android y Pilar 9B dataset acústico real.",
+  "version": "2.0.80",
+  "build": 99,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.80/RhinoCycler-Pro-v2.0.80.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.80/RhinoCycler-Pro-v2.0.80.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.80/rhinocycler-pro_2.0.80_arm64.deb",
+  "debSha256": "6afa95c6a3c0bca479bcd6cbb3a9ff98fe91c7cd12bfe948aee711b5e78313b0",
+  "releaseNotes": "v2.0.80 (build 99): HUD Sala en Vivo con cámara 1080p y 4 relojes SVG calibrados, Calibrador de Tanque por EC Promedio de Variedades, Banco de Variedades desplegable sincronizado en Orange Pi + Importador .json con Finder nativo en Mac, Dead Man's Switch (Telegram), Watchdog Hardware Linux 14s, Guardrails ESP32 (OTA Rollback, I2C Recovery, Stale y Techo Duro Bombas) y Semáforo Anti-Fallas en 4. SISTEMA.",
   "releaseDate": "2026-12-08",
   "mandatory": false,
-  "notes": "v2.0.79 (build 98): Modo Táctil 7\" Fit-to-Screen en Orange Pi (1024x600 nativo, fuzz=16, calibrador 4 esquinas y dock inferior), Modo Claro Lab Studio con gráficos adaptativos, reproductor MP3 SSD con skin Winamp 2.x, WebRTC AEC + fix voz fantasma, optimización térmica CPU (-5°C), fix scroll APK Android y Pilar 9B dataset acústico real."
+  "notes": "v2.0.80 (build 99): HUD Sala en Vivo con cámara 1080p y 4 relojes SVG calibrados, Calibrador de Tanque por EC Promedio de Variedades, Banco de Variedades desplegable sincronizado en Orange Pi + Importador .json con Finder nativo en Mac, Dead Man's Switch (Telegram), Watchdog Hardware Linux 14s, Guardrails ESP32 (OTA Rollback, I2C Recovery, Stale y Techo Duro Bombas) y Semáforo Anti-Fallas en 4. SISTEMA."
 }
