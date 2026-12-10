@@ -1,12 +1,12 @@
 {
-  "version": "2.0.81",
-  "build": 100,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.81/RhinoCycler-Pro-v2.0.81.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.81/RhinoCycler-Pro-v2.0.81.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.81/rhinocycler-pro_2.0.81_arm64.deb",
-  "debSha256": "e9caf4d70e605e85c43703ac3356c1b812034c3ed610a8e3888f892ec9f73f76",
-  "releaseNotes": "v2.0.81 (build 100): Teclas mecánicas Teenage Engineering OP-1/EP-133 en los 16 relés + botón maestro AUTO/MANUAL hermanado y fix de fluidez, seguridad eléctrica crítica (fin de encendido masivo en SET_MASTER_MODE + arranque escalonado Soft-Start 350ms en ESP32), Mapa de 16 macetas vertical 4x4 con Modo Pintar en 1 toque, Banco de Variedades compacto + eliminar lote, renombre global a Tanque de Nutrientes, Temp Agua Entrada editable sincronizada en Orange Pi y fix de espacios vacíos WebKit.",
+  "version": "2.0.82",
+  "build": 101,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.82/RhinoCycler-Pro-v2.0.82.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.82/RhinoCycler-Pro-v2.0.82.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.82/rhinocycler-pro_2.0.82_arm64.deb",
+  "debSha256": "edf3733d1fb3474e99c298417afbb24489dbe8d5494b9e68afa464f483c7d6c6",
+  "releaseNotes": "v2.0.82 (build 101): Banco de Variedades con filtros en vivo (variedad, banco, índica/sativa, floración), Mi Stock (⭐), Exportar/Vaciar .json y protección de Receta promedio para catálogos grandes; Fotoperíodo & Superciclo como fuente única de verdad en toda la app; galería de borrado selectivo de fotos Time-Lapse en Caja Negra; gráfico 12h ampliado con Diagnóstico Climático (% Confort, DIF Día/Noche, Punto de Rocío); reordenamiento y compactación de Sustrato Coco y Telemetría Multi-Variable; y fix responsive HiDPI móvil en Gemelo Digital MPC y Sismógrafo Circadiano.",
   "releaseDate": "2026-12-09",
   "mandatory": false,
-  "notes": "v2.0.81 (build 100): Teclas mecánicas Teenage Engineering OP-1/EP-133 en los 16 relés + botón maestro AUTO/MANUAL hermanado y fix de fluidez, seguridad eléctrica crítica (fin de encendido masivo en SET_MASTER_MODE + arranque escalonado Soft-Start 350ms en ESP32), Mapa de 16 macetas vertical 4x4 con Modo Pintar en 1 toque, Banco de Variedades compacto + eliminar lote, renombre global a Tanque de Nutrientes, Temp Agua Entrada editable sincronizada en Orange Pi y fix de espacios vacíos WebKit."
+  "notes": "v2.0.82 (build 101): Banco de Variedades con filtros en vivo (variedad, banco, índica/sativa, floración), Mi Stock (⭐), Exportar/Vaciar .json y protección de Receta promedio para catálogos grandes; Fotoperíodo & Superciclo como fuente única de verdad en toda la app; galería de borrado selectivo de fotos Time-Lapse en Caja Negra; gráfico 12h ampliado con Diagnóstico Climático (% Confort, DIF Día/Noche, Punto de Rocío); reordenamiento y compactación de Sustrato Coco y Telemetría Multi-Variable; y fix responsive HiDPI móvil en Gemelo Digital MPC y Sismógrafo Circadiano."
 }
