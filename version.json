@@ -1,12 +1,12 @@
 {
-  "version": "2.0.82",
-  "build": 101,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.82/RhinoCycler-Pro-v2.0.82.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.82/RhinoCycler-Pro-v2.0.82.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.82/rhinocycler-pro_2.0.82_arm64.deb",
-  "debSha256": "edf3733d1fb3474e99c298417afbb24489dbe8d5494b9e68afa464f483c7d6c6",
-  "releaseNotes": "v2.0.82 (build 101): Banco de Variedades con filtros en vivo (variedad, banco, índica/sativa, floración), Mi Stock (⭐), Exportar/Vaciar .json y protección de Receta promedio para catálogos grandes; Fotoperíodo & Superciclo como fuente única de verdad en toda la app; galería de borrado selectivo de fotos Time-Lapse en Caja Negra; gráfico 12h ampliado con Diagnóstico Climático (% Confort, DIF Día/Noche, Punto de Rocío); reordenamiento y compactación de Sustrato Coco y Telemetría Multi-Variable; y fix responsive HiDPI móvil en Gemelo Digital MPC y Sismógrafo Circadiano.",
-  "releaseDate": "2026-12-09",
+  "version": "2.0.83",
+  "build": 102,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.83/RhinoCycler-Pro-v2.0.83.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.83/RhinoCycler-Pro-v2.0.83.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.83/rhinocycler-pro_2.0.83_arm64.deb",
+  "debSha256": "822f42d89dde44ee0e3911a4c517c13ef9bab99b4474301e9382c00a605b2511",
+  "releaseNotes": "v2.0.83 (build 102): Ingreso biométrico con Huella Digital y bloqueo opcional al abrir la app en APK Android (Keystore cifrado); filtro anti-eco acústico de 5 pings + confirmación de saltos en ESP32 (AJ-SR04M) y precisión unificada (X.X L) en toda la consola; layout móvil plegado (320-440px) optimizado y sub-solapas sin scroll infinito; cámara 7\" Orange Pi sin recorte inferior; y Calculadora de Tanque mostrando únicamente variedades asignadas o buscadas manualmente.",
+  "releaseDate": "2026-12-10",
   "mandatory": false,
-  "notes": "v2.0.82 (build 101): Banco de Variedades con filtros en vivo (variedad, banco, índica/sativa, floración), Mi Stock (⭐), Exportar/Vaciar .json y protección de Receta promedio para catálogos grandes; Fotoperíodo & Superciclo como fuente única de verdad en toda la app; galería de borrado selectivo de fotos Time-Lapse en Caja Negra; gráfico 12h ampliado con Diagnóstico Climático (% Confort, DIF Día/Noche, Punto de Rocío); reordenamiento y compactación de Sustrato Coco y Telemetría Multi-Variable; y fix responsive HiDPI móvil en Gemelo Digital MPC y Sismógrafo Circadiano."
+  "notes": "v2.0.83 (build 102): Ingreso biométrico con Huella Digital y bloqueo opcional al abrir la app en APK Android (Keystore cifrado); filtro anti-eco acústico de 5 pings + confirmación de saltos en ESP32 (AJ-SR04M) y precisión unificada (X.X L) en toda la consola; layout móvil plegado (320-440px) optimizado y sub-solapas sin scroll infinito; cámara 7\" Orange Pi sin recorte inferior; y Calculadora de Tanque mostrando únicamente variedades asignadas o buscadas manualmente."
 }
