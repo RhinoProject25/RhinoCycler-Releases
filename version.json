@@ -1,12 +1,12 @@
 {
-  "version": "2.0.84",
-  "build": 103,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.84/RhinoCycler-Pro-v2.0.84.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.84/RhinoCycler-Pro-v2.0.84.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.84/rhinocycler-pro_2.0.84_arm64.deb",
-  "debSha256": "2183f1cafef7943a4714ad18f1349a29e86aca23fee74f4ee65a3f3595a715e8",
-  "releaseNotes": "v2.0.84 (build 103): Blindaje integral post-corte eléctrico y resiliencia LAN — bloqueo de encendido accidental nocturno y riego con reloj sin sincronizar + inyección de hora LAN (SYNC_TIME) desde Orange Pi; relés con re-descubrimiento inmediato, reintento automático y reversión honesta de UI ante fallo de enlace (HTTP 503); filtro anti-ruido EMI en caudalímetro/runoff; IP estática 192.168.0.202 + mDNS orangepi4pro.local / rhinocycler-esp32.local; banner diagnóstico de enlace Orange Pi ↔ ESP32 con botón Re-escanear; ventana limpia OTA; y limpieza de 1.4 GB en MicroSD.",
+  "version": "2.0.85",
+  "build": 104,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.85/RhinoCycler-Pro-v2.0.85.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.85/RhinoCycler-Pro-v2.0.85.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.85/rhinocycler-pro_2.0.85_arm64.deb",
+  "debSha256": "dd03cebf2f1052c56a38bda43296635065579f4ca3031b7f10de0a3692b99623",
+  "releaseNotes": "v2.0.85 (build 104): Rediseño visual y ergonomía práctica — separación semántica marca naranja vs verde óptimo y paleta invariante por variable; arranque por defecto en Modo Oscuro sin destello blanco + fix de contraste Modo Claro móvil y perilla AUTO/MANUAL; eliminación de lecturas demo y falsos sliders (barras con banda objetivo); 3. Control en Orange Pi 7\" con la primera fila completa de relés y botones OP-1 visibles sin scroll; flujo único en 2. Cultivo; barra superior limpia y cabecera APK delgada; barra diaria Rutina de Sala (Pulso Manual R1 2-toques, pH/EC, Vaciado Bidón); y limpieza de los 25 textos residuales de Tanque de Nutrientes en móvil.",
   "releaseDate": "2026-12-11",
   "mandatory": false,
-  "notes": "v2.0.84 (build 103): Blindaje integral post-corte eléctrico y resiliencia LAN — bloqueo de encendido accidental nocturno y riego con reloj sin sincronizar + inyección de hora LAN (SYNC_TIME) desde Orange Pi; relés con re-descubrimiento inmediato, reintento automático y reversión honesta de UI ante fallo de enlace (HTTP 503); filtro anti-ruido EMI en caudalímetro/runoff; IP estática 192.168.0.202 + mDNS orangepi4pro.local / rhinocycler-esp32.local; banner diagnóstico de enlace Orange Pi ↔ ESP32 con botón Re-escanear; ventana limpia OTA; y limpieza de 1.4 GB en MicroSD."
+  "notes": "v2.0.85 (build 104): Rediseño visual y ergonomía práctica — separación semántica marca naranja vs verde óptimo y paleta invariante por variable; arranque por defecto en Modo Oscuro sin destello blanco + fix de contraste Modo Claro móvil y perilla AUTO/MANUAL; eliminación de lecturas demo y falsos sliders (barras con banda objetivo); 3. Control en Orange Pi 7\" con la primera fila completa de relés y botones OP-1 visibles sin scroll; flujo único en 2. Cultivo; barra superior limpia y cabecera APK delgada; barra diaria Rutina de Sala (Pulso Manual R1 2-toques, pH/EC, Vaciado Bidón); y limpieza de los 25 textos residuales de Tanque de Nutrientes en móvil."
 }
