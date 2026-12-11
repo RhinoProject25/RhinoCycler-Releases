@@ -1,12 +1,12 @@
 {
-  "version": "2.0.86",
-  "build": 105,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.86/RhinoCycler-Pro-v2.0.86.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.86/RhinoCycler-Pro-v2.0.86.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.86/rhinocycler-pro_2.0.86_arm64.deb",
-  "debSha256": "905384180616f9b3fc4286b0564959de8f84df51b11a995ad755bfadb60b2bc8",
-  "releaseNotes": "v2.0.86 (build 105): Sub-pestaña dedicada ☀️ Superciclo & Fotoperíodo (24h / 26h) en 2. Cultivo con regímenes rápidos 1-toque, tarjeta resumen en Plan & Dieta y accesos directos desde 0. Vista General y 1. Cockpit; más reparación integral de Cámara USB 24/7 (regla udev anti-autosuspend USB, descubrimiento dinámico V4L2, eliminación de envenenamiento con frames negros en NPU, endpoint /api/camera/status, señal WS camera_offline y fix WebKit viewport).",
+  "version": "2.0.87",
+  "build": 106,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.87/RhinoCycler-Pro-v2.0.87.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.87/RhinoCycler-Pro-v2.0.87.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.87/rhinocycler-pro_2.0.87_arm64.deb",
+  "debSha256": "0145c0dee777b96fd854450098c70580e3b3266cef1d71415e01c33f3f6fab85",
+  "releaseNotes": "v2.0.87 (build 106): Fix definitivo de desconexión USB UVC en webcam Jieli 4c4a:4a55 — drenado continuo de buffers V4L2 sin pausas de 2.5s mientras está abierta la captura (elimina USB disconnect al +4s), BUFFERSIZE=3, presets UVC seguros (solo 50Hz si está soportado), bloqueo udev de interfaz USB Audio defectuosa (ep 0x82) en 4c4a:4a55, y script de recuperación de controladores USB Allwinner.",
   "releaseDate": "2026-12-11",
   "mandatory": false,
-  "notes": "v2.0.86 (build 105): Sub-pestaña dedicada ☀️ Superciclo & Fotoperíodo (24h / 26h) en 2. Cultivo con regímenes rápidos 1-toque, tarjeta resumen en Plan & Dieta y accesos directos desde 0. Vista General y 1. Cockpit; más reparación integral de Cámara USB 24/7 (regla udev anti-autosuspend USB, descubrimiento dinámico V4L2, eliminación de envenenamiento con frames negros en NPU, endpoint /api/camera/status, señal WS camera_offline y fix WebKit viewport)."
+  "notes": "v2.0.87 (build 106): Fix definitivo de desconexión USB UVC en webcam Jieli 4c4a:4a55 — drenado continuo de buffers V4L2 sin pausas de 2.5s mientras está abierta la captura (elimina USB disconnect al +4s), BUFFERSIZE=3, presets UVC seguros (solo 50Hz si está soportado), bloqueo udev de interfaz USB Audio defectuosa (ep 0x82) en 4c4a:4a55, y script de recuperación de controladores USB Allwinner."
 }
