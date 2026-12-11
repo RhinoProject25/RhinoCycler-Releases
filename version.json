@@ -1,12 +1,12 @@
 {
-  "version": "2.0.85",
-  "build": 104,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.85/RhinoCycler-Pro-v2.0.85.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.85/RhinoCycler-Pro-v2.0.85.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.85/rhinocycler-pro_2.0.85_arm64.deb",
-  "debSha256": "dd03cebf2f1052c56a38bda43296635065579f4ca3031b7f10de0a3692b99623",
-  "releaseNotes": "v2.0.85 (build 104): Rediseño visual y ergonomía práctica — separación semántica marca naranja vs verde óptimo y paleta invariante por variable; arranque por defecto en Modo Oscuro sin destello blanco + fix de contraste Modo Claro móvil y perilla AUTO/MANUAL; eliminación de lecturas demo y falsos sliders (barras con banda objetivo); 3. Control en Orange Pi 7\" con la primera fila completa de relés y botones OP-1 visibles sin scroll; flujo único en 2. Cultivo; barra superior limpia y cabecera APK delgada; barra diaria Rutina de Sala (Pulso Manual R1 2-toques, pH/EC, Vaciado Bidón); y limpieza de los 25 textos residuales de Tanque de Nutrientes en móvil.",
+  "version": "2.0.86",
+  "build": 105,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.86/RhinoCycler-Pro-v2.0.86.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.86/RhinoCycler-Pro-v2.0.86.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.86/rhinocycler-pro_2.0.86_arm64.deb",
+  "debSha256": "905384180616f9b3fc4286b0564959de8f84df51b11a995ad755bfadb60b2bc8",
+  "releaseNotes": "v2.0.86 (build 105): Sub-pestaña dedicada ☀️ Superciclo & Fotoperíodo (24h / 26h) en 2. Cultivo con regímenes rápidos 1-toque, tarjeta resumen en Plan & Dieta y accesos directos desde 0. Vista General y 1. Cockpit; más reparación integral de Cámara USB 24/7 (regla udev anti-autosuspend USB, descubrimiento dinámico V4L2, eliminación de envenenamiento con frames negros en NPU, endpoint /api/camera/status, señal WS camera_offline y fix WebKit viewport).",
   "releaseDate": "2026-12-11",
   "mandatory": false,
-  "notes": "v2.0.85 (build 104): Rediseño visual y ergonomía práctica — separación semántica marca naranja vs verde óptimo y paleta invariante por variable; arranque por defecto en Modo Oscuro sin destello blanco + fix de contraste Modo Claro móvil y perilla AUTO/MANUAL; eliminación de lecturas demo y falsos sliders (barras con banda objetivo); 3. Control en Orange Pi 7\" con la primera fila completa de relés y botones OP-1 visibles sin scroll; flujo único en 2. Cultivo; barra superior limpia y cabecera APK delgada; barra diaria Rutina de Sala (Pulso Manual R1 2-toques, pH/EC, Vaciado Bidón); y limpieza de los 25 textos residuales de Tanque de Nutrientes en móvil."
+  "notes": "v2.0.86 (build 105): Sub-pestaña dedicada ☀️ Superciclo & Fotoperíodo (24h / 26h) en 2. Cultivo con regímenes rápidos 1-toque, tarjeta resumen en Plan & Dieta y accesos directos desde 0. Vista General y 1. Cockpit; más reparación integral de Cámara USB 24/7 (regla udev anti-autosuspend USB, descubrimiento dinámico V4L2, eliminación de envenenamiento con frames negros en NPU, endpoint /api/camera/status, señal WS camera_offline y fix WebKit viewport)."
 }
