@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/RhinoCycler-Pro-v2.0.88.apk",
   "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/RhinoCycler-Pro-v2.0.88.dmg",
   "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/rhinocycler-pro_2.0.88_arm64.deb",
-  "debSha256": "a3c7063efc666ae82c0985b6bba2bb90d33e25842360bcc306cbf78e76fe2459",
+  "debSha256": "6eee3a5fd14436315ea3bcedc177a4f24e34b5f1c91f433d2def5a0019c0ffba",
   "releaseNotes": "v2.0.88 (build 107): Fix definitivo de instalación Android APK ('el paquete no es válido') — firma triple v1+v2+v3 sobre el keystore original, descargas externas limpias desde WebView, endpoint directo /apk en Orange Pi LAN/Funnel y redirecciones Vercel sincronizadas.",
   "releaseDate": "2026-12-12",
   "mandatory": false,
