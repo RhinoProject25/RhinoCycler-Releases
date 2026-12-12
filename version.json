@@ -1,12 +1,12 @@
 {
-  "version": "2.0.87",
-  "build": 106,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.87/RhinoCycler-Pro-v2.0.87.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.87/RhinoCycler-Pro-v2.0.87.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.87/rhinocycler-pro_2.0.87_arm64.deb",
-  "debSha256": "0145c0dee777b96fd854450098c70580e3b3266cef1d71415e01c33f3f6fab85",
-  "releaseNotes": "v2.0.87 (build 106): Fix definitivo de desconexión USB UVC en webcam Jieli 4c4a:4a55 — drenado continuo de buffers V4L2 sin pausas de 2.5s mientras está abierta la captura (elimina USB disconnect al +4s), BUFFERSIZE=3, presets UVC seguros (solo 50Hz si está soportado), bloqueo udev de interfaz USB Audio defectuosa (ep 0x82) en 4c4a:4a55, y script de recuperación de controladores USB Allwinner.",
-  "releaseDate": "2026-12-11",
+  "version": "2.0.88",
+  "build": 107,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/RhinoCycler-Pro-v2.0.88.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/RhinoCycler-Pro-v2.0.88.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/rhinocycler-pro_2.0.88_arm64.deb",
+  "debSha256": "a3c7063efc666ae82c0985b6bba2bb90d33e25842360bcc306cbf78e76fe2459",
+  "releaseNotes": "v2.0.88 (build 107): Fix definitivo de instalación Android APK ('el paquete no es válido') — firma triple v1+v2+v3 sobre el keystore original, descargas externas limpias desde WebView, endpoint directo /apk en Orange Pi LAN/Funnel y redirecciones Vercel sincronizadas.",
+  "releaseDate": "2026-12-12",
   "mandatory": false,
-  "notes": "v2.0.87 (build 106): Fix definitivo de desconexión USB UVC en webcam Jieli 4c4a:4a55 — drenado continuo de buffers V4L2 sin pausas de 2.5s mientras está abierta la captura (elimina USB disconnect al +4s), BUFFERSIZE=3, presets UVC seguros (solo 50Hz si está soportado), bloqueo udev de interfaz USB Audio defectuosa (ep 0x82) en 4c4a:4a55, y script de recuperación de controladores USB Allwinner."
+  "notes": "v2.0.88 (build 107): Fix definitivo de instalación Android APK ('el paquete no es válido') — firma triple v1+v2+v3 sobre el keystore original, descargas externas limpias desde WebView, endpoint directo /apk en Orange Pi LAN/Funnel y redirecciones Vercel sincronizadas."
 }
