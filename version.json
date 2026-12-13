@@ -1,12 +1,12 @@
 {
-  "version": "2.0.88",
-  "build": 107,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/RhinoCycler-Pro-v2.0.88.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/RhinoCycler-Pro-v2.0.88.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.88/rhinocycler-pro_2.0.88_arm64.deb",
-  "debSha256": "6eee3a5fd14436315ea3bcedc177a4f24e34b5f1c91f433d2def5a0019c0ffba",
-  "releaseNotes": "v2.0.88 (build 107): Fix definitivo de instalación Android APK ('el paquete no es válido') — firma triple v1+v2+v3 sobre el keystore original, descargas externas limpias desde WebView, endpoint directo /apk en Orange Pi LAN/Funnel y redirecciones Vercel sincronizadas.",
-  "releaseDate": "2026-12-12",
+  "version": "2.0.89",
+  "build": 108,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.89/RhinoCycler-Pro-v2.0.89.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.89/RhinoCycler-Pro-v2.0.89.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.89/rhinocycler-pro_2.0.89_arm64.deb",
+  "debSha256": "b11824c4b21802378c967e6e99f98769d35a810e06dd857bc1f3f7529808bc6d",
+  "releaseNotes": "v2.0.89 (build 108): Dead Man's Switch externo configurable desde UI y /deadman (fix latido saliente), backup automático SQLite verificado hacia Telegram (/backup y semanal domingos 04:15) y firmware ESP32 v2.0.84 flasheado por OTA en vivo.",
+  "releaseDate": "2026-12-13",
   "mandatory": false,
-  "notes": "v2.0.88 (build 107): Fix definitivo de instalación Android APK ('el paquete no es válido') — firma triple v1+v2+v3 sobre el keystore original, descargas externas limpias desde WebView, endpoint directo /apk en Orange Pi LAN/Funnel y redirecciones Vercel sincronizadas."
+  "notes": "v2.0.89 (build 108): Dead Man's Switch externo configurable desde UI y /deadman (fix latido saliente), backup automático SQLite verificado hacia Telegram (/backup y semanal domingos 04:15) y firmware ESP32 v2.0.84 flasheado por OTA en vivo."
 }
