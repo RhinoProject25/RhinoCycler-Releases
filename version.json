@@ -1,12 +1,12 @@
 {
-  "version": "2.0.89",
-  "build": 108,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.89/RhinoCycler-Pro-v2.0.89.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.89/RhinoCycler-Pro-v2.0.89.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v2.0.89/rhinocycler-pro_2.0.89_arm64.deb",
-  "debSha256": "b11824c4b21802378c967e6e99f98769d35a810e06dd857bc1f3f7529808bc6d",
-  "releaseNotes": "v2.0.89 (build 108): Dead Man's Switch externo configurable desde UI y /deadman (fix latido saliente), backup automático SQLite verificado hacia Telegram (/backup y semanal domingos 04:15) y firmware ESP32 v2.0.84 flasheado por OTA en vivo.",
-  "releaseDate": "2026-12-13",
+  "version": "1.0.0",
+  "build": 109,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.0.0/RhinoCycler-Pro-v1.0.0.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.0.0/RhinoCycler-Pro-v1.0.0.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.0.0/rhinocycler-pro_1.0.0_arm64.deb",
+  "debSha256": "2e5917a01f8100aeb58fa564fca7464f2d70ed3970735e4dffd52dac4606607d",
+  "releaseNotes": "Release v1.0.0 Producción (build 109): primera versión oficial 100% autónoma (Orange Pi 4 Pro + ESP32 v2.0.85 + Tailscale Funnel + GitHub Releases + Backups Telegram, sin Vercel ni Supabase). Incluye asistente de voz Rigoberto (Gemini Live Achird @23300Hz + wake-word ONNX entrenado), balance de masa cruzado de riego, Dead Man's Switch y UI táctil 7\" pulida.",
+  "releaseDate": "2026-12-15",
   "mandatory": false,
-  "notes": "v2.0.89 (build 108): Dead Man's Switch externo configurable desde UI y /deadman (fix latido saliente), backup automático SQLite verificado hacia Telegram (/backup y semanal domingos 04:15) y firmware ESP32 v2.0.84 flasheado por OTA en vivo."
+  "notes": "Release v1.0.0 Producción (build 109): primera versión oficial 100% autónoma (Orange Pi 4 Pro + ESP32 v2.0.85 + Tailscale Funnel + GitHub Releases + Backups Telegram, sin Vercel ni Supabase). Incluye asistente de voz Rigoberto (Gemini Live Achird @23300Hz + wake-word ONNX entrenado), balance de masa cruzado de riego, Dead Man's Switch y UI táctil 7\" pulida."
 }
