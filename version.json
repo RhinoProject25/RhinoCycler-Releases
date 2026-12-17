@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "build": 109,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.0.0/RhinoCycler-Pro-v1.0.0.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.0.0/RhinoCycler-Pro-v1.0.0.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.0.0/rhinocycler-pro_1.0.0_arm64.deb",
-  "debSha256": "2e5917a01f8100aeb58fa564fca7464f2d70ed3970735e4dffd52dac4606607d",
-  "releaseNotes": "Release v1.0.0 Producción (build 109): primera versión oficial 100% autónoma (Orange Pi 4 Pro + ESP32 v2.0.85 + Tailscale Funnel + GitHub Releases + Backups Telegram, sin Vercel ni Supabase). Incluye asistente de voz Rigoberto (Gemini Live Achird @23300Hz + wake-word ONNX entrenado), balance de masa cruzado de riego, Dead Man's Switch y UI táctil 7\" pulida.",
-  "releaseDate": "2026-12-15",
+  "version": "1.1.0",
+  "build": 110,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.0/RhinoCycler-Pro-v1.1.0.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.0/RhinoCycler-Pro-v1.1.0.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.0/rhinocycler-pro_1.1.0_arm64.deb",
+  "debSha256": "895f3e54ce9298c71fe7fb684444a8fce26be886dfc8b662f828821d9a1a5b47",
+  "releaseNotes": "Release v1.1.0 (build 110): Arquitectura modular de 14 instrumentos vectoriales vivos (Espectrómetro Spider Farmer 350–780 nm, Consola Hidráulica 07, Dosificador Unificado 14 con 10 marcas, Cascada 16 macetas y Motor CO₂ manual), Modo Relleno Guiado de tanque, Consola 1-Clic Timelapse MP4, Parte Diario Inteligente por Telegram (08:30 AM con foto), Auto-EQ acústico de parlantes 10 bandas + HPF, y wake-word 'Che Rhino' ONNX personalizado en micrófono USB condensador.",
+  "releaseDate": "2026-12-17",
   "mandatory": false,
-  "notes": "Release v1.0.0 Producción (build 109): primera versión oficial 100% autónoma (Orange Pi 4 Pro + ESP32 v2.0.85 + Tailscale Funnel + GitHub Releases + Backups Telegram, sin Vercel ni Supabase). Incluye asistente de voz Rigoberto (Gemini Live Achird @23300Hz + wake-word ONNX entrenado), balance de masa cruzado de riego, Dead Man's Switch y UI táctil 7\" pulida."
+  "notes": "Release v1.1.0 (build 110): Arquitectura modular de 14 instrumentos vectoriales vivos (Espectrómetro Spider Farmer 350–780 nm, Consola Hidráulica 07, Dosificador Unificado 14 con 10 marcas, Cascada 16 macetas y Motor CO₂ manual), Modo Relleno Guiado de tanque, Consola 1-Clic Timelapse MP4, Parte Diario Inteligente por Telegram (08:30 AM con foto), Auto-EQ acústico de parlantes 10 bandas + HPF, y wake-word 'Che Rhino' ONNX personalizado en micrófono USB condensador."
 }
