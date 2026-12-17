@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
-  "build": 110,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.0/RhinoCycler-Pro-v1.1.0.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.0/RhinoCycler-Pro-v1.1.0.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.0/rhinocycler-pro_1.1.0_arm64.deb",
-  "debSha256": "895f3e54ce9298c71fe7fb684444a8fce26be886dfc8b662f828821d9a1a5b47",
-  "releaseNotes": "Release v1.1.0 (build 110): Arquitectura modular de 14 instrumentos vectoriales vivos (Espectrómetro Spider Farmer 350–780 nm, Consola Hidráulica 07, Dosificador Unificado 14 con 10 marcas, Cascada 16 macetas y Motor CO₂ manual), Modo Relleno Guiado de tanque, Consola 1-Clic Timelapse MP4, Parte Diario Inteligente por Telegram (08:30 AM con foto), Auto-EQ acústico de parlantes 10 bandas + HPF, y wake-word 'Che Rhino' ONNX personalizado en micrófono USB condensador.",
+  "version": "1.1.1",
+  "build": 111,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.1/RhinoCycler-Pro-v1.1.1.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.1/RhinoCycler-Pro-v1.1.1.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.1/rhinocycler-pro_1.1.1_arm64.deb",
+  "debSha256": "194db21887fffb7c18f0ab273336dc53ef0808865aa2d618b1313217b3108e25",
+  "releaseNotes": "Release v1.1.1 (build 111): Consolidación de voz 'Che Rhino' y fluidez Orange Pi — prompt neutro anti-alucinación Gemini STT + doble confirmación acústica (>=0.70), control real de los 16 relés (ON/OFF/AUTO) sobre IP dinámica ESP32 (.206), escritura real en Bitácora SQLite, carga manual de pH/EC, foto y backup a Telegram por voz, optimización de rendimiento WebKit 7\" (lazy-render 14 instrumentos + cores A76 Nice=-5) y deduplicación de reporte diario Telegram (08:30 AM).",
   "releaseDate": "2026-12-17",
   "mandatory": false,
-  "notes": "Release v1.1.0 (build 110): Arquitectura modular de 14 instrumentos vectoriales vivos (Espectrómetro Spider Farmer 350–780 nm, Consola Hidráulica 07, Dosificador Unificado 14 con 10 marcas, Cascada 16 macetas y Motor CO₂ manual), Modo Relleno Guiado de tanque, Consola 1-Clic Timelapse MP4, Parte Diario Inteligente por Telegram (08:30 AM con foto), Auto-EQ acústico de parlantes 10 bandas + HPF, y wake-word 'Che Rhino' ONNX personalizado en micrófono USB condensador."
+  "notes": "Release v1.1.1 (build 111): Consolidación de voz 'Che Rhino' y fluidez Orange Pi — prompt neutro anti-alucinación Gemini STT + doble confirmación acústica (>=0.70), control real de los 16 relés (ON/OFF/AUTO) sobre IP dinámica ESP32 (.206), escritura real en Bitácora SQLite, carga manual de pH/EC, foto y backup a Telegram por voz, optimización de rendimiento WebKit 7\" (lazy-render 14 instrumentos + cores A76 Nice=-5) y deduplicación de reporte diario Telegram (08:30 AM)."
 }
