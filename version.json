@@ -1,12 +1,12 @@
 {
-  "version": "1.1.4",
-  "build": 114,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.4/RhinoCycler-Pro-v1.1.4.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.4/RhinoCycler-Pro-v1.1.4.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.4/rhinocycler-pro_1.1.4_arm64.deb",
-  "debSha256": "1e9e8481df51be3fcba47c3c7b225a157df53aaaec0870c41a436994bae914c9",
-  "releaseNotes": "Release v1.1.4 (build 114): Rhino IA sobre NVIDIA Nemotron 3.5 Lightning ($0) con fallback automático a Gemini 3.5 Flash-Lite + breaker aislado para visión (Super VL 120B), anti-eco y anti-corte en chat, watcher semanal de modelos NVIDIA, botón flotante Rhino IA visible en APK teléfono/Fold, gráficos multi-variable sin parpadeo, fix de colisión del reloj en pantalla Orange Pi 7\", Bitácora sin duplicados, arranque ~3s, nivel estimado de batea de runoff (1.25L) y estado real de relés.",
+  "version": "1.1.5",
+  "build": 115,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.5/RhinoCycler-Pro-v1.1.5.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.5/RhinoCycler-Pro-v1.1.5.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.5/rhinocycler-pro_1.1.5_arm64.deb",
+  "debSha256": "8679e9dab2d3640a4971ee4bbdb56f95278e1351d3f312e02bde608c542a1741",
+  "releaseNotes": "Release v1.1.5 (build 115): Incluye saneamiento limpio de snapshots MJPEG de la webcam Jieli 4c4a:4a55 (0 warnings 'Corrupt JPEG data' en pantalla Orange Pi y visión IA), sumado a todo lo de v1.1.4 (Rhino IA sobre NVIDIA Nemotron 3.5 Lightning $0 con fallback Gemini 3.5 Flash-Lite, breaker aislado para visión Super VL 120B, anti-eco/anti-corte, fix de reloj en pantalla Orange Pi 7\", botón Rhino IA visible en APK y gráficos sin parpadeo).",
   "releaseDate": "2026-12-19",
   "mandatory": false,
-  "notes": "Release v1.1.4 (build 114): Rhino IA sobre NVIDIA Nemotron 3.5 Lightning ($0) con fallback automático a Gemini 3.5 Flash-Lite + breaker aislado para visión (Super VL 120B), anti-eco y anti-corte en chat, watcher semanal de modelos NVIDIA, botón flotante Rhino IA visible en APK teléfono/Fold, gráficos multi-variable sin parpadeo, fix de colisión del reloj en pantalla Orange Pi 7\", Bitácora sin duplicados, arranque ~3s, nivel estimado de batea de runoff (1.25L) y estado real de relés."
+  "notes": "Release v1.1.5 (build 115): Incluye saneamiento limpio de snapshots MJPEG de la webcam Jieli 4c4a:4a55 (0 warnings 'Corrupt JPEG data' en pantalla Orange Pi y visión IA), sumado a todo lo de v1.1.4 (Rhino IA sobre NVIDIA Nemotron 3.5 Lightning $0 con fallback Gemini 3.5 Flash-Lite, breaker aislado para visión Super VL 120B, anti-eco/anti-corte, fix de reloj en pantalla Orange Pi 7\", botón Rhino IA visible en APK y gráficos sin parpadeo)."
 }
