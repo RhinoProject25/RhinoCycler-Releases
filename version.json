@@ -1,12 +1,12 @@
 {
-  "version": "1.1.8",
-  "build": 118,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.8/RhinoCycler-Pro-v1.1.8.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.8/RhinoCycler-Pro-v1.1.8.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.8/rhinocycler-pro_1.1.8_arm64.deb",
-  "debSha256": "5c26bf233a6d3e6dc5da34e8934e96da97139b74a229aa9646918260ffea335d",
-  "releaseNotes": "Release v1.1.8 (build 118): botones táctiles ON/AUTO/OFF en los 16 relés (nombres ampliados y color de estado en AUTO), bloque 100% automático agronómico (piso VWC 25% con guarda anti-aire <=8%, curva runoff discharge D1–D54, caudal nominal vs medido, AH/HD, W/ft², perfil Front Row Ag, aviso anti-precipitación Ca/fosfatos, incompatibilidad EC bomba única R1, Higiene & Load-In), carpa corregida a 1.5x1.5 m (2.25 m² / 24.2 ft²), /api/wave5/status ~11.6x más rápido (mediana 12.1 ms en caliente), gemelo hidráulico isométrico /anatomia_hidraulica.html, hardening de voz (wake-word, timeout Gemini TTS 10 s, Open-Meteo, vosk) y firmware ESP32 v2.0.92 (WifiFallbackGuard, OTA WDT 2.14x, ArduinoOTA.onEnd limpio y OTA_PASS rotada).",
+  "version": "1.1.9",
+  "build": 119,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.9/RhinoCycler-Pro-v1.1.9.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.9/RhinoCycler-Pro-v1.1.9.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.9/rhinocycler-pro_1.1.9_arm64.deb",
+  "debSha256": "132db4ac6f67f18507178a7a1a6d92afe8a3450b3d2fbc871c308141a1fd3f4d",
+  "releaseNotes": "Release v1.1.9 (build 119): consolidación completa de Fases 1, 1b, 2 y 3 — Tarjeta 15 de Tiempo en Fase VPD, Riesgo de Moho/Botrytis (0–100), Punto de Rocío y códigos de diagnóstico RC-101..RC-401 en hora local es-AR; Notas de Cata post-curado con ranking automático por variedad, Inventario de Semillas (-1/+1 atómico) y Modo Invitado solo-lectura con JWT revocable (200/403/401); relay WebRTC/MSE go2rtc v1.11.0 ARM64 (19.3 MB RAM, sin tocar /dev/video0) + push secundario ntfy independiente de Telegram; índices RGB de canopia estilo PlantCV (ExG, VARI, % cobertura verde, clorosis en 37.5 ms CPU), Silero VAD ONNX (1.2 MB, 24.2 ms/s ARM64), header C++ SimpleKalman1D (13/13 tests) y suite pytest 100% en verde. Compatible con firmware ESP32 v2.0.92.",
   "releaseDate": "2026-12-22",
   "mandatory": false,
-  "notes": "Release v1.1.8 (build 118): botones táctiles ON/AUTO/OFF en los 16 relés (nombres ampliados y color de estado en AUTO), bloque 100% automático agronómico (piso VWC 25% con guarda anti-aire <=8%, curva runoff discharge D1–D54, caudal nominal vs medido, AH/HD, W/ft², perfil Front Row Ag, aviso anti-precipitación Ca/fosfatos, incompatibilidad EC bomba única R1, Higiene & Load-In), carpa corregida a 1.5x1.5 m (2.25 m² / 24.2 ft²), /api/wave5/status ~11.6x más rápido (mediana 12.1 ms en caliente), gemelo hidráulico isométrico /anatomia_hidraulica.html, hardening de voz (wake-word, timeout Gemini TTS 10 s, Open-Meteo, vosk) y firmware ESP32 v2.0.92 (WifiFallbackGuard, OTA WDT 2.14x, ArduinoOTA.onEnd limpio y OTA_PASS rotada)."
+  "notes": "Release v1.1.9 (build 119): consolidación completa de Fases 1, 1b, 2 y 3 — Tarjeta 15 de Tiempo en Fase VPD, Riesgo de Moho/Botrytis (0–100), Punto de Rocío y códigos de diagnóstico RC-101..RC-401 en hora local es-AR; Notas de Cata post-curado con ranking automático por variedad, Inventario de Semillas (-1/+1 atómico) y Modo Invitado solo-lectura con JWT revocable (200/403/401); relay WebRTC/MSE go2rtc v1.11.0 ARM64 (19.3 MB RAM, sin tocar /dev/video0) + push secundario ntfy independiente de Telegram; índices RGB de canopia estilo PlantCV (ExG, VARI, % cobertura verde, clorosis en 37.5 ms CPU), Silero VAD ONNX (1.2 MB, 24.2 ms/s ARM64), header C++ SimpleKalman1D (13/13 tests) y suite pytest 100% en verde. Compatible con firmware ESP32 v2.0.92."
 }
