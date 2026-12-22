@@ -1,12 +1,12 @@
 {
-  "version": "1.1.6",
-  "build": 116,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.6/RhinoCycler-Pro-v1.1.6.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.6/RhinoCycler-Pro-v1.1.6.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.6/rhinocycler-pro_1.1.6_arm64.deb",
-  "debSha256": "51095f8be44067537a4100a462802995cbf98013f44f5c50b89f945635935f2f",
-  "releaseNotes": "Release v1.1.6 (build 116): Sprint de estabilidad y confianza — voice_service.py en núcleos rápidos A76 (58.8% -> 14.3% CPU, WebRTC AEC intacto), WebKitWebProcess optimizado (1073 -> 364 MB RAM) con watchdog cada 60s (auto-reload ante cambio de build o RAM alta), llama-server Qwen3.5-2B bajo demanda (-1.04 GB RAM), rate-limit 429 en Tailscale Funnel (LAN/Tailnet exentos), chequeo automático de updates en onResume() de la APK, bomba desagote R8 en AUTO, 2 warnings C++ eliminados y suite C++ ampliada (12/12 PASS).",
-  "releaseDate": "2026-12-19",
+  "version": "1.1.8",
+  "build": 118,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.8/RhinoCycler-Pro-v1.1.8.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.8/RhinoCycler-Pro-v1.1.8.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.1.8/rhinocycler-pro_1.1.8_arm64.deb",
+  "debSha256": "5c26bf233a6d3e6dc5da34e8934e96da97139b74a229aa9646918260ffea335d",
+  "releaseNotes": "Release v1.1.8 (build 118): botones táctiles ON/AUTO/OFF en los 16 relés (nombres ampliados y color de estado en AUTO), bloque 100% automático agronómico (piso VWC 25% con guarda anti-aire <=8%, curva runoff discharge D1–D54, caudal nominal vs medido, AH/HD, W/ft², perfil Front Row Ag, aviso anti-precipitación Ca/fosfatos, incompatibilidad EC bomba única R1, Higiene & Load-In), carpa corregida a 1.5x1.5 m (2.25 m² / 24.2 ft²), /api/wave5/status ~11.6x más rápido (mediana 12.1 ms en caliente), gemelo hidráulico isométrico /anatomia_hidraulica.html, hardening de voz (wake-word, timeout Gemini TTS 10 s, Open-Meteo, vosk) y firmware ESP32 v2.0.92 (WifiFallbackGuard, OTA WDT 2.14x, ArduinoOTA.onEnd limpio y OTA_PASS rotada).",
+  "releaseDate": "2026-12-22",
   "mandatory": false,
-  "notes": "Release v1.1.6 (build 116): Sprint de estabilidad y confianza — voice_service.py en núcleos rápidos A76 (58.8% -> 14.3% CPU, WebRTC AEC intacto), WebKitWebProcess optimizado (1073 -> 364 MB RAM) con watchdog cada 60s (auto-reload ante cambio de build o RAM alta), llama-server Qwen3.5-2B bajo demanda (-1.04 GB RAM), rate-limit 429 en Tailscale Funnel (LAN/Tailnet exentos), chequeo automático de updates en onResume() de la APK, bomba desagote R8 en AUTO, 2 warnings C++ eliminados y suite C++ ampliada (12/12 PASS)."
+  "notes": "Release v1.1.8 (build 118): botones táctiles ON/AUTO/OFF en los 16 relés (nombres ampliados y color de estado en AUTO), bloque 100% automático agronómico (piso VWC 25% con guarda anti-aire <=8%, curva runoff discharge D1–D54, caudal nominal vs medido, AH/HD, W/ft², perfil Front Row Ag, aviso anti-precipitación Ca/fosfatos, incompatibilidad EC bomba única R1, Higiene & Load-In), carpa corregida a 1.5x1.5 m (2.25 m² / 24.2 ft²), /api/wave5/status ~11.6x más rápido (mediana 12.1 ms en caliente), gemelo hidráulico isométrico /anatomia_hidraulica.html, hardening de voz (wake-word, timeout Gemini TTS 10 s, Open-Meteo, vosk) y firmware ESP32 v2.0.92 (WifiFallbackGuard, OTA WDT 2.14x, ArduinoOTA.onEnd limpio y OTA_PASS rotada)."
 }
