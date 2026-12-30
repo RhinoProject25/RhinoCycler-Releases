@@ -1,12 +1,12 @@
 {
-  "version": "1.3.1",
-  "build": 122,
-  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.3.1/RhinoCycler-Pro-v1.3.1.apk",
-  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.3.1/RhinoCycler-Pro-v1.3.1.dmg",
-  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.3.1/rhinocycler-pro_1.3.1_arm64.deb",
-  "debSha256": "a2c1867a34930c88696ed2003102a03638b04918687158ae4bf1e1a9557cda96",
-  "releaseNotes": "Release v1.3.1 (build 122): fix definitivo de submenús fijos en macOS WKWebView; CH-10 DLI proyectado desde PPFD en vivo y proyección fin de luz unificada; 20 correcciones de QA Profundo (Pasadas 1 y 2) incluyendo fotoperíodo por etapa en Modo de Operación (Veg 18/6·19/7 vs Flora 12/12·13/13), botón Cerrar táctil en Orange Pi 7\", 3 enlaces directos de calibración en Tanque, apagado limpio del hub sin SIGKILL, caché 30s en /api/fdr/timeline (15.4×), Cut-Off P3 sincronizado, alertas VWC Coco coherentes, limpieza de íconos $ y Tema Claro en Dieta, y prioridad Standby en VPD. Compatible con ESP32 v2.0.93.",
+  "version": "1.3.2",
+  "build": 123,
+  "apkUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.3.2/RhinoCycler-Pro-v1.3.2.apk",
+  "dmgUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.3.2/RhinoCycler-Pro-v1.3.2.dmg",
+  "debUrl": "https://github.com/RhinoProject25/RhinoCycler-Releases/releases/download/v1.3.2/rhinocycler-pro_1.3.2_arm64.deb",
+  "debSha256": "772dace4c87a4b4b403d9bc696d1577b32d9aa98f6b9137a5097f982b913fa1d",
+  "releaseNotes": "Release v1.3.2 (build 123): watchdog silencioso WebRTC AEC cada 60 s para garantizar el wake-word \"Che Rhino\" sin cortes; sincronización cross-device de calibraciones (batea runoff, bidón, caudalímetros, screensaver y ESP32); sirena tipo bomberos 24/7 (5 s por jack_out) antes del TTS en alertas críticas con controles en Guardia NPU & Anti-Fugas; soporte completo para ESP32 v2.0.94–v2.0.95 (histéresis R8 desde ADC Vacía+40, alerta UI bloqueo 90 s, protección 15 min de sondas TDS+DS18B20 en GPIO 12 con estado \"En reposo protegido\" en UI y Pre-Vuelo, y detector de ráfaga real de runoff en Standby).",
   "releaseDate": "2026-12-29",
   "mandatory": false,
-  "notes": "Release v1.3.1 (build 122): fix definitivo de submenús fijos en macOS WKWebView; CH-10 DLI proyectado desde PPFD en vivo y proyección fin de luz unificada; 20 correcciones de QA Profundo (Pasadas 1 y 2) incluyendo fotoperíodo por etapa en Modo de Operación (Veg 18/6·19/7 vs Flora 12/12·13/13), botón Cerrar táctil en Orange Pi 7\", 3 enlaces directos de calibración en Tanque, apagado limpio del hub sin SIGKILL, caché 30s en /api/fdr/timeline (15.4×), Cut-Off P3 sincronizado, alertas VWC Coco coherentes, limpieza de íconos $ y Tema Claro en Dieta, y prioridad Standby en VPD. Compatible con ESP32 v2.0.93."
+  "notes": "Release v1.3.2 (build 123): watchdog silencioso WebRTC AEC cada 60 s para garantizar el wake-word \"Che Rhino\" sin cortes; sincronización cross-device de calibraciones (batea runoff, bidón, caudalímetros, screensaver y ESP32); sirena tipo bomberos 24/7 (5 s por jack_out) antes del TTS en alertas críticas con controles en Guardia NPU & Anti-Fugas; soporte completo para ESP32 v2.0.94–v2.0.95 (histéresis R8 desde ADC Vacía+40, alerta UI bloqueo 90 s, protección 15 min de sondas TDS+DS18B20 en GPIO 12 con estado \"En reposo protegido\" en UI y Pre-Vuelo, y detector de ráfaga real de runoff en Standby)."
 }
